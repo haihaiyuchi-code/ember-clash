@@ -1,0 +1,24 @@
+{
+  "shots": [
+    {
+      "description": "Opening face-off: Blaze and Gale square up at full health under the ROUND 1 / FIGHT! call, round pips and the dusk arena in full view.",
+      "file": "1-versus.jpg",
+      "url": "http://localhost:8080/?shot=versus&seed=7"
+    },
+    {
+      "description": "Mid-fight: Blaze lands a heavy kick on Gale, hit sparks bursting, Gale reeling in hitstun, both health bars showing damage and meters building.",
+      "file": "2-fight.jpg",
+      "url": "http://localhost:8080/?shot=fight&seed=7"
+    },
+    {
+      "description": "Special: Blaze's ember blast pressed against Gale's guard, blue block sparks flashing at the contact point, Gale holding her guard.",
+      "file": "3-special.jpg",
+      "url": "http://localhost:8080/?shot=special&seed=7"
+    },
+    {
+      "description": "The finish: a big K.O. banner, Blaze holding his victory pose, Gale down on the floor, and the round pips showing Blaze one round up.",
+      "file": "4-ko.jpg",
+      "url": "http://localhost:8080/?shot=ko&seed=7"
+    }
+  ]
+}
